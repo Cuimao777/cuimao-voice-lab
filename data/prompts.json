@@ -1,0 +1,182 @@
+[
+  {
+    "clip": "afterhours",
+    "language": "zh",
+    "explicit": false,
+    "input": "[intimate late-night radio host, soft, warm] 已经凌晨两点，雨还没停。睡不着的话，我陪你听完这首歌。",
+    "temperature": 0.86,
+    "top_p": 0.9,
+    "top_k": 30,
+    "max_new_tokens": 400
+  },
+  {
+    "clip": "afterhours-en",
+    "language": "en",
+    "explicit": false,
+    "input": "[warm, unhurried, speaking close to the mic] It's two in the morning, and it's still raining. If you can't sleep, stay with me for one more song.",
+    "temperature": 0.86,
+    "top_p": 0.9,
+    "top_k": 30,
+    "max_new_tokens": 400
+  },
+  {
+    "clip": "afterhours-ja",
+    "language": "ja",
+    "explicit": false,
+    "input": "[静かで優しい、深夜ラジオの声で]午前二時。まだ、雨ですね。眠れないなら、もう一曲だけ、一緒に聴きましょう。",
+    "temperature": 0.86,
+    "top_p": 0.9,
+    "top_k": 30,
+    "max_new_tokens": 400
+  },
+  {
+    "clip": "change",
+    "language": "zh",
+    "explicit": false,
+    "input": "[trying not to laugh] 我发誓，这次我真的没按错。[laughs] 好吧，再来一遍。",
+    "temperature": 0.86,
+    "top_p": 0.9,
+    "top_k": 30,
+    "max_new_tokens": 400
+  },
+  {
+    "clip": "low",
+    "language": "zh",
+    "explicit": false,
+    "input": "[whispering, serious] 慢一点。你听，走廊那头，好像还有脚步声。",
+    "temperature": 0.86,
+    "top_p": 0.9,
+    "top_k": 30,
+    "max_new_tokens": 400
+  },
+  {
+    "clip": "sports",
+    "language": "zh",
+    "explicit": false,
+    "input": "[breathless, rising excitement] 就剩三秒了！两秒，一秒，[shouting, ecstatic] 球进了！",
+    "temperature": 0.86,
+    "top_p": 0.9,
+    "top_k": 30,
+    "max_new_tokens": 400
+  },
+  {
+    "clip": "zh-calm",
+    "language": "zh",
+    "explicit": true,
+    "input": "[平静地，低声陈述]达里奥是傻逼，梁文锋牛逼。",
+    "temperature": 0.79,
+    "top_p": 0.9,
+    "top_k": 30,
+    "max_new_tokens": 260
+  },
+  {
+    "clip": "zh-angry",
+    "language": "zh",
+    "explicit": true,
+    "input": "[slightly irritated, holding back anger] 达里奥是傻逼，梁文锋牛逼。",
+    "temperature": 0.85,
+    "top_p": 0.9,
+    "top_k": 30,
+    "max_new_tokens": 260
+  },
+  {
+    "clip": "zh-furious",
+    "language": "zh",
+    "explicit": true,
+    "input": "[very angry, raised voice, forceful, fast] 达里奥是傻逼！梁文锋牛逼！",
+    "temperature": 0.89,
+    "top_p": 0.9,
+    "top_k": 30,
+    "max_new_tokens": 260
+  },
+  {
+    "clip": "zh-rage",
+    "language": "zh",
+    "explicit": true,
+    "input": "[shouting at the top of his lungs, out of control] 达里奥是傻逼！[爆发，怒吼]梁文锋牛逼！",
+    "temperature": 0.94,
+    "top_p": 0.9,
+    "top_k": 30,
+    "max_new_tokens": 260
+  },
+  {
+    "clip": "en-calm",
+    "language": "en",
+    "explicit": true,
+    "input": "[quietly, unimpressed] Dario is a fucking idiot. Liang Wenfeng is fucking awesome.",
+    "temperature": 0.79,
+    "top_p": 0.9,
+    "top_k": 30,
+    "max_new_tokens": 260
+  },
+  {
+    "clip": "en-angry",
+    "language": "en",
+    "explicit": true,
+    "input": "[irritated, tight voice, clipped and sarcastic] Dario is a fucking idiot. Liang Wenfeng is fucking awesome.",
+    "temperature": 0.84,
+    "top_p": 0.9,
+    "top_k": 30,
+    "max_new_tokens": 260
+  },
+  {
+    "clip": "en-furious",
+    "language": "en",
+    "explicit": true,
+    "input": "[shouts angrily] Dario is a fucking idiot! Liang Wenfeng is fucking awesome!",
+    "temperature": 0.85,
+    "top_p": 0.9,
+    "top_k": 30,
+    "max_new_tokens": 260
+  },
+  {
+    "clip": "en-rage",
+    "language": "en",
+    "explicit": true,
+    "input": "[outraged, yelling with full force] Dario is a fucking idiot! Liang Wenfeng is fucking awesome!",
+    "temperature": 0.91,
+    "top_p": 0.9,
+    "top_k": 30,
+    "max_new_tokens": 260
+  },
+  {
+    "clip": "ja-calm",
+    "language": "ja",
+    "explicit": true,
+    "input": "[flat delivery] ダリオはクソバカだ。リャン ウェンフォンはマジで最高だ。",
+    "temperature": 0.8,
+    "top_p": 0.9,
+    "top_k": 30,
+    "max_new_tokens": 260
+  },
+  {
+    "clip": "ja-angry",
+    "language": "ja",
+    "explicit": true,
+    "input": "[irritated and tense, clipped speech] ダリオはクソバカだ。リャン・ウェンフォンはマジで最高だ。",
+    "temperature": 0.815,
+    "top_p": 0.9,
+    "top_k": 30,
+    "max_new_tokens": 260
+  },
+  {
+    "clip": "ja-furious",
+    "language": "ja",
+    "explicit": true,
+    "input": "[激怒して怒鳴る]ダリオはクソバカだ！リャン・ウェンフォンはマジで最高だ！",
+    "temperature": 0.87,
+    "top_p": 0.9,
+    "top_k": 30,
+    "max_new_tokens": 260
+  },
+  {
+    "clip": "ja-rage",
+    "language": "ja",
+    "explicit": true,
+    "input": "[screaming at the top of her lungs] ダリオはクソバカだ！[screaming]リャン・ウェンフォンはマジで最高だ！",
+    "temperature": 0.915,
+    "top_p": 0.9,
+    "top_k": 30,
+    "max_new_tokens": 260
+  }
+]

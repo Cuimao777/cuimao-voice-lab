@@ -1,0 +1,22 @@
+Cuimao Voice Lab
+Independent inference study and synthetic listening examples by Cuimao.
+Built with Fish Audio
+
+Fish Audio Drama 3
+These Fish Audio Materials are licensed under the Fish Audio Community License, Version 1.0. Copyright © 39 AI, INC. All Rights Reserved.
+https://huggingface.co/fishaudio/drama-3/blob/9718202c34c295af2c12a665b715f2669797a2c3/LICENSE
+
+Fish Audio Realtime1-Mini Thinker and ATD
+These Fish Audio Materials are licensed under the Fish Audio Community License, Version 1.1. Copyright © 39 AI, INC. All Rights Reserved.
+https://huggingface.co/fishaudio/realtime1-mini-thinker/blob/ef956067ef3ec89fc59d9391719b5472854d8a59/LICENSE
+https://huggingface.co/fishaudio/realtime1-mini-atd/blob/3fd38d6f911f669452215168e4f97811acee70f7/LICENSE
+
+The repository includes original research notes, measurement utilities and synthetic audio.
+No model checkpoints or private conditioning assets are distributed.
+The overlay tool applies local changes to a separately obtained Apache-2.0 vLLM-Omni checkout.
+The original vLLM-Omni project and license are available at
+https://github.com/vllm-project/vllm-omni/tree/925abfd3437c9ddd07f80ee26f891f091f173a60
+
+The examples are published for listening and technical evaluation. Publishing these examples does not grant consent to clone the speaker, impersonate anyone, or use the voice as an endorsement. The scripted lines do not represent statements by the named individuals or the upstream projects.
+
+音频为合成演示，供试听和技术评估。公开试听不代表同意克隆声线、冒充他人或用于商业背书。台词不代表被提及人物或上游项目的言论。仓库未分发权重或私有音色材料。

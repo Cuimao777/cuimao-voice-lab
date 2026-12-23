@@ -1,0 +1,7 @@
+{
+  "trials": 1,
+  "interruption_onset_to_first_event_s": 1.296,
+  "simulated_queued_audio_at_event_s": 19.941,
+  "next_reply_audio_s": 3.808,
+  "next_reply_done": true
+}

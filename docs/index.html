@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f6f6f0">
+  <meta name="description" content="Hear 18 synthetic Cuimao performances in Mandarin, English and Japanese with measured generation times. Built with Fish Audio.">
+  <title>Cuimao Voice Lab · Listening room</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="tracks.js" defer></script>
+  <script src="room.js" defer></script>
+</head>
+<body>
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 3.8Q6 2 7.8 3L21 11Q22.4 12 21 13L7.8 21Q6 22 6 20.2Z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M5 3h5v18H5zm9 0h5v18h-5z"/></symbol>
+    <symbol id="i-forward" viewBox="0 0 24 24"><path d="M4 4l13 8L4 20zm14 0h2v16h-2z"/></symbol>
+    <symbol id="i-previous" viewBox="0 0 24 24"><path d="M20 4L7 12l13 8zM4 4h2v16H4z"/></symbol>
+    <symbol id="i-exit" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15" stroke="currentColor" stroke-width="2" fill="none"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M2 4h20v2H2zm0 7h11v2H2zm0 7h11v2H2zm14-8 7 5-7 5z"/></symbol>
+  </svg>
+  <div class="wrap">
+    <header>
+      <a href="index.html" class="brand"><img src="mark.svg" width="31" height="31" alt="">Cuimao Voice Lab</a>
+      <nav>
+        <a id="paper" href="https://github.com/Cuimao777/cuimao-voice-lab"><span data-tr="report">Report</span><svg><use href="#i-exit"/></svg></a>
+        <button id="locale" type="button">中文</button>
+      </nav>
+    </header>
+    <main>
+      <div class="intro">
+        <div>
+          <div class="eyebrow"><span class="led"></span>DRAMA 3 &nbsp;/&nbsp; <span data-tr="series">Listening study 01</span></div>
+          <h1 data-tr="title">One voice, three languages.</h1>
+        </div>
+        <p class="deck" data-tr="description">18 synthetic clips. Compare the same night on air, then listen for laughter, breath and anger.</p>
+      </div>
+      <noscript>Enable JavaScript for the player or <a href="audio/night.mp3">listen to the three radio clips</a>.</noscript>
+      <section class="player">
+        <audio id="sound" preload="metadata"></audio>
+        <div class="play-head">
+          <div class="cliphead">
+            <span id="lang" class="chip"></span>
+            <span id="take"></span><span id="playing-title"></span>
+          </div>
+          <div class="downloads"><a id="wav" download>WAV ↓</a><a id="mp3" download>MP3 ↓</a></div>
+        </div>
+        <div class="lyrics"><p id="words" aria-live="polite"></p></div>
+        <div id="timeline">
+          <svg id="wave" viewBox="0 0 1152 84" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <clipPath id="position"><rect id="mask" x="0" y="0" width="0" height="84"/></clipPath>
+              <path id="bars" stroke-width="3.6" fill="none"/>
+            </defs>
+            <use href="#bars" stroke="#808882"/>
+            <use href="#bars" stroke="#d7fb60" clip-path="url(#position)"/>
+            <line id="cursor" x1="0" x2="0" y1="0" y2="84" stroke="#d7fb60" stroke-width="2.3"/>
+          </svg>
+          <input id="seek" type="range" min="0" max="1000" value="0" aria-label="Position">
+        </div>
+        <div class="under">
+          <div class="transport">
+            <button class="skip" id="previous" type="button" aria-label="Previous"><svg><use href="#i-previous"/></svg></button>
+            <button id="play" type="button" aria-label="Play"><svg><use href="#i-play"/></svg></button>
+            <button class="skip" id="next" type="button" aria-label="Next"><svg><use href="#i-forward"/></svg></button>
+            <div id="clock">0.0 / 0.0 s</div>
+          </div>
+          <dl>
+            <div><dt data-tr="first">First PCM</dt><dd id="first"></dd></div>
+            <div><dt data-tr="complete">To EOF</dt><dd id="wall"></dd></div>
+            <div><dt data-tr="raw">Raw duration</dt><dd id="raw"></dd></div>
+            <div><dt data-tr="loudness">Edited level</dt><dd id="loudness"></dd></div>
+          </dl>
+        </div>
+        <div id="error" role="alert" hidden></div>
+      </section>
+      <div class="switch">
+        <div class="tabs">
+          <button type="button" id="clean"><span data-tr="scenes">Scenes</span> <small>06</small></button>
+          <button type="button" id="explicit"><span data-tr="intensity">Intensity</span> <small>12</small> <b data-tr="tag">Explicit</b></button>
+        </div>
+        <button id="sequence" type="button"><svg><use href="#i-list"/></svg><span data-tr="playall">Play set</span></button>
+      </div>
+      <div id="list"></div>
+      <div id="notes">
+        <p data-tr="timing"></p>
+        <a id="methods" href="https://github.com/Cuimao777/cuimao-voice-lab/tree/main/deployment"><span data-tr="methods">Methods</span><svg><use href="#i-exit"/></svg></a>
+      </div>
+    </main>
+    <footer>
+      <span>Built with Fish Audio</span>
+      <span data-tr="privacy">Synthetic audio only · No microphone or live inference</span>
+      <a href="https://github.com/Cuimao777/cuimao-voice-lab">GitHub <svg><use href="#i-exit"/></svg></a>
+    </footer>
+  </div>
+</body>
+</html>
